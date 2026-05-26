@@ -1,0 +1,12 @@
+# Conda environments and package caches
+.conda/
+env/
+envs/
+venv/
+.venv/
+*.conda
+
+# Miscellaneous Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
